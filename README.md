@@ -49,6 +49,29 @@ The most important architectural principle is that read operations and write ope
 | Auth | JWT/PyJWT | Bearer-token authentication |
 | Testing | Pytest/FastAPI TestClient | Basic endpoint and OpenAPI tests |
 
+## 3.1 Running with Docker
+
+1. Ensure Docker is installed and running.
+2. From the repository root, start the service and dependencies:
+
+```bash
+docker compose up --build
+```
+
+3. When the stack is ready, the API is available at:
+
+```text
+http://localhost:8000
+```
+
+4. To stop the containers:
+
+```bash
+docker compose down
+```
+
+> This assumes the provided `docker-compose.yml` defines PostgreSQL, Redis, RabbitMQ, and the FastAPI service.
+
 ## 4. Repository Structure
 
 ```text

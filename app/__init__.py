@@ -1,0 +1,1 @@
+"""HobbyFi AI Copilot backend."""
